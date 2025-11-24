@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sentence-transformers
+transformers
+torch
+scikit-learn
+numpy
+pandas
+openpyxl
+requests
+huggingface-hub
